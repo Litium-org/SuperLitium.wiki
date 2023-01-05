@@ -178,7 +178,7 @@ function _init()
 end
 ```
 
-## litgraphics.getWindowSize() **[added in 0.2.1]****
+## litgraphics.getWindowSize() **[added in 0.2.1]**
 
 return the window width
 
