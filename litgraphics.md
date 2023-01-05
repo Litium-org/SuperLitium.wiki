@@ -135,9 +135,9 @@ litiumapi.litgraphics.newText(text, x, y, size, textcolor, backgroundcolor)
 | text | The main string you want display |
 | x | X coordinate |
 | y | Y coordinate |
-| size | color id based on color table |
-| textcolor | color id based on color table |
-| backgroundcolor | color id based on color table |
+| size | pixel size |
+| textcolor | text color id based on color table |
+| backgroundcolor | background color id based on color table |
 
 example :
 
