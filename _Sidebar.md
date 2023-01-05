@@ -7,7 +7,6 @@
 
 * [Litgraphics][litgraphics]
 * [litinput][litinput]
-* [litsystem][litsystem]
 * [litgame][litgame]
 * [litsave][litsave]
 * [litaudio][litaudio]
@@ -17,8 +16,6 @@
 [litgraphics]: https://github.com/Litium-org/SuperLitium/wiki/litgraphics
 
 [litinput]: https://github.com/Litium-org/SuperLitium/wiki/litinput
-
-[litsystem]: https://github.com/Litium-org/SuperLitium/wiki/litsystem
 
 [litgame]: https://github.com/Litium-org/SuperLitium/wiki/litgame
 
