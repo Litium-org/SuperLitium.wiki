@@ -1,4 +1,7 @@
+# Litium Documentation
+* [Getting started][home]
 # LitiumAPI Modules
-* [Start][home]
+* [Litgraphics][litgraphics]
 
 [home]: https://github.com/Litium-org/SuperLitium/wiki
+[litgraphics]: https://github.com/Litium-org/SuperLitium/wiki/litgraphics
