@@ -180,7 +180,7 @@ end
 
 ## litgraphics.getWindowSize() **[added in 0.2.1]**
 
-return the window width
+return the window width and height
 
 ```lua
 litiumapi.litgraphics.getWindowSize()
@@ -188,7 +188,7 @@ litiumapi.litgraphics.getWindowSize()
 
 ```lua
 function _init()
-    -- return the window height
+    -- return the window width and height
     litiumapi.litgraphics.getWindowSize()
 end
 ```
