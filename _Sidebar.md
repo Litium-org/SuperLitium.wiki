@@ -1,16 +1,16 @@
 # Litium Documentation
 
-* [Getting started][home]
-* [Callbacks][callbacks]
+- [Getting started][home]
+- [Callbacks][callbacks]
 
 # LitiumAPI Modules
 
-* [Litgraphics][litgraphics]
-* [litinput][litinput]
-* [keyconstants][keyconstants]
-* [litgame][litgame]
-* [litsave][litsave]
-* [litaudio][litaudio]
+- [Litgraphics][litgraphics]
+- [litinput][litinput]
+ - [keyconstants][keyconstants]
+- [litgame][litgame]
+- [litsave][litsave]
+- [litaudio][litaudio]
 
 [home]: https://github.com/Litium-org/SuperLitium/wiki
 [callbacks]: https://github.com/Litium-org/SuperLitium/wiki/callbacks
