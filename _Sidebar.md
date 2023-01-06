@@ -18,7 +18,7 @@
 
 [litinput]: https://github.com/Litium-org/SuperLitium/wiki/litinput
 
-[litinput][keyconstants]: https://github.com/Litium-org/SuperLitium/wiki/keyconstants
+[keyconstants]: https://github.com/Litium-org/SuperLitium/wiki/keyconstants
 
 [litgame]: https://github.com/Litium-org/SuperLitium/wiki/litgame
 
