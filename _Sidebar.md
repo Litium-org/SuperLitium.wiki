@@ -7,7 +7,7 @@
 
 * [Litgraphics][litgraphics]
 * [litinput][litinput]
-* [litinput][litinput][keyconstants]
+* [keyconstants][keyconstants]
 * [litgame][litgame]
 * [litsave][litsave]
 * [litaudio][litaudio]
