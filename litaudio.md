@@ -97,7 +97,7 @@ litiumapi.litaudio.control.play(tag)
 
 ### litaudio.control.stop()
 
-Play a sound source based on it tag
+Stop a sound source based on it tag
 
 Usage :
 
@@ -107,7 +107,7 @@ litiumapi.litaudio.control.stop(tag)
 
 ### litaudio.control.pause()
 
-Play a sound source based on it tag
+Pause a sound source based on it tag
 
 Usage :
 
