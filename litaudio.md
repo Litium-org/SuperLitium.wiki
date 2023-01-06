@@ -34,8 +34,8 @@ litiumapi.litaudio.newSource(sourceName, songData)
 
 | Parameters | Usage |
 |----------|----------|
-| sourceName | The name of your sound source |
-| songData | The table that contains a valid song values |
+| `String`: sourceName | The name of your sound source |
+| `Table`: songData | The table that contains a valid song values |
 
 Example :
 
@@ -63,7 +63,7 @@ litiumapi.litaudio.updateSource(sourceName)
 
 | Parameters | Usage |
 |----------|----------|
-| sourceName | The name of your sound source |
+| `String`: sourceName | The name of your sound source |
 
 Example :
 
