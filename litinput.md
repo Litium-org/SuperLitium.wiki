@@ -21,9 +21,13 @@ end
 
 | Parameters  | Usage  |
 | ------------ | ------------ |
-| key | The key you want check is down |
+| `string`: key | The key you want check is down |
 
 [Check here to see the key constants](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)
+
+| Return |
+|------------|
+| `Boolean` : Button is down |
 
 Example :
 
@@ -63,7 +67,7 @@ end
 
 | Parameters  | Usage  |
 | ------------ | ------------ |
-| button | The mouse button you want check is down (Must be a number) |
+| `number`: button | The mouse button you want check is down |
 
 | Allowed buttons |
 | ------------ |
@@ -73,6 +77,10 @@ end
 | 4 |
 | 5 |
 | 6 |
+
+| Return |
+|------------|
+| `Boolean` : Button pressed |
 
 Example :
 
@@ -94,6 +102,11 @@ Usage :
 ```lua
 local mousex, mousey = litiumapi.litinput.mouse.getMousePosition()
 ```
+
+| Return |
+|------------|
+| `number` : Mouse X |
+| `number` : Mouse Y |
 
 Example :
 
