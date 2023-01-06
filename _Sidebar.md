@@ -7,13 +7,14 @@
 
 - [Litgraphics][litgraphics]
 - [litinput][litinput]
- - [keyconstants][keyconstants]
+- [keyconstants][keyconstants]
 - [litgame][litgame]
 - [litsave][litsave]
 - [litaudio][litaudio]
 
 [home]: https://github.com/Litium-org/SuperLitium/wiki
 [callbacks]: https://github.com/Litium-org/SuperLitium/wiki/callbacks
+
 [litgraphics]: https://github.com/Litium-org/SuperLitium/wiki/litgraphics
 
 [litinput]: https://github.com/Litium-org/SuperLitium/wiki/litinput
