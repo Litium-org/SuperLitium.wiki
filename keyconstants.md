@@ -1,5 +1,7 @@
 # Key constanst
 
+`Extends Litiumapi.litinput`
+
 List of all supported keys
 
 | List of keys  |
