@@ -142,7 +142,7 @@ end
 
 ### litgame.collision.rectMetting() **[Added on 0.1.5]**
 
-Check collision of two objects
+Check collision of two rectangles
 
 Usage :
 
