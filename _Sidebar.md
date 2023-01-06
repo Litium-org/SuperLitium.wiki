@@ -5,7 +5,7 @@
 
 # LitiumAPI Modules
 
-- [Litgraphics][litgraphics]
+- [litgraphics][litgraphics]
 - [litinput][litinput]
 - [keyconstants][keyconstants]
 - [litgame][litgame]
