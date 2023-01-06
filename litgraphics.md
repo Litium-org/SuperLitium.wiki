@@ -42,10 +42,10 @@ litiumapi.litgraphics.newSprite(sprite, x, y, size)
 
 | Parameters  | Usage  |
 | ------------ | ------------ |
-| sprite | the sprite table, required to draw |
-| x | X coordinate |
-| y | Y coordinate |
-| size | the sprite size |
+| `Table`: sprite | the sprite table, required to draw |
+| `number`: x | X coordinate |
+| `number`: y | Y coordinate |
+| `number`: size | the sprite size |
 
 example :
 
@@ -82,12 +82,12 @@ litiumapi.litgraphics.rect(filltype, x, y, w, h, colorid)
 
 | Parameters  | Usage  |
 | ------------ | ------------ |
-| filltype | the way rect is draw, can be "fill" or "line" |
-| x | X coordinate |
-| y | Y coordinate |
-| w | the width of the rectangle |
-| h | the width of the rectangle |
-| colorid | color id based on color table |
+| `string`: filltype | the way rect is draw, can be "fill" or "line" |
+| `number`: x | X coordinate |
+| `number`: y | Y coordinate |
+| `number`: w | the width of the rectangle |
+| `number`: h | the width of the rectangle |
+| `number`: colorid | color id based on color table |
 
 example :
 
@@ -111,7 +111,7 @@ litiumapi.litgraphics.backgroundColor(colorid)
 
 | Parameters  | Usage  |
 | ------------ | ------------ |
-| colorid | color id based on color table |
+| `number`: colorid | color id based on color table |
 
 example :
 
@@ -132,12 +132,12 @@ litiumapi.litgraphics.newText(text, x, y, size, textcolor, backgroundcolor)
 
 | Parameters  | Usage  |
 | ------------ | ------------ |
-| text | The main string you want display |
-| x | X coordinate |
-| y | Y coordinate |
-| size | pixel size |
-| textcolor | text color id based on color table |
-| backgroundcolor | background color id based on color table |
+| `string`: text | The main string you want display |
+| `number`: x | X coordinate |
+| `number`: y | Y coordinate |
+| `number`: size | pixel size |
+| `number`: textcolor | text color id based on color table |
+| `number`: backgroundcolor | background color id based on color table |
 
 example :
 
