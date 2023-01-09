@@ -184,11 +184,41 @@ return the window width and height
 
 ```lua
 litiumapi.litgraphics.getWindowSize()
+```iumapi.litgraphics.getWindowSize()
 ```
 
 ```lua
 function _init()
     -- return the window width and height
     litiumapi.litgraphics.getWindowSize()
+end
+```
+
+## litgraphics.loadSpriteFile()
+
+return loaded content from a .spr file
+
+```lua
+litiumapi.litgraphics.loadSpriteFile(filename)
+```
+
+| Parameters  | Usage  |
+| ------------ | ------------ |
+| `string`: filename | The main string you want display |
+
+| Return |
+| ------------ |
+| `Table`: sprite |
+
+
+Example :
+
+```lua
+function _init()
+    litlogo = litiumapi.litgraphics.loadSpriteFile("litlogo")
+end
+
+function _render()
+    litiumapi.litgraphics.newSprite(litlogo, 90, 90, 4)
 end
 ```
