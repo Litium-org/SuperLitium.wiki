@@ -66,3 +66,21 @@ function _keydown(k, code)
     print(k, code)
 end
 ```
+
+##_gamepaddown()
+
+
+
+This function is called when a gamepad button is pressed.
+
+Example :
+
+```lua
+function _gamepaddown(jstk, button)
+    if joystick ~= nil then
+    	print("callback running " .. button .. " pressed")
+    end
+end
+```
+
+`joystick` : A global variable that contains joystick & gamepad information
