@@ -19,14 +19,14 @@ if litiumapi.litinput.keyboard.isKeyDown(key) then
 end
 ```
 
-| Parameters  | Usage  |
-| ------------ | ------------ |
+| Parameters    | Usage                          |
+| ------------- | ------------------------------ |
 | `string`: key | The key you want check is down |
 
-[Check here to see the key constants](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)
+[[Check here to see the key constants](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)
 
-| Return |
-|------------|
+| Return                     |
+| -------------------------- |
 | `Boolean` : Button is down |
 
 Example :
@@ -65,27 +65,26 @@ if litiumapi.litinput.mouse.isButtonDown(button) then
 end
 ```
 
-| Parameters  | Usage  |
-| ------------ | ------------ |
+| Parameters       | Usage                                   |
+| ---------------- | --------------------------------------- |
 | `number`: button | The mouse button you want check is down |
 
 | Allowed buttons |
-| ------------ |
-| 1 |
-| 2 |
-| 3 |
-| 4 |
-| 5 |
-| 6 |
+| --------------- |
+| 1               |
+| 2               |
+| 3               |
+| 4               |
+| 5               |
+| 6               |
 
-| Return |
-|------------|
+| Return                     |
+| -------------------------- |
 | `Boolean` : Button pressed |
 
 Example :
 
 ```lua
-
 function _update(elapsed)
     if litiumapi.litinput.mouse.isButtonDown(1) then
         print("Button clicked")
@@ -103,17 +102,78 @@ Usage :
 local mousex, mousey = litiumapi.litinput.mouse.getMousePosition()
 ```
 
-| Return |
-|------------|
+| Return             |
+| ------------------ |
 | `number` : Mouse X |
 | `number` : Mouse Y |
 
 Example :
 
 ```lua
-
 function _update(elapsed)
     local mousex, mousey = litiumapi.litinput.mouse.getMousePosition()
     print(mousex, mousey)
+end
+```
+
+## Gamepad
+
+### litinput.gamepad.isButtonPressed()
+
+Usage :
+
+```lua
+if litiumapi.litinput.gamepad.isButtonPressed(button) then
+end
+```
+
+| Parameters | Usage              |
+| ---------- | ------------------ |
+| button     | The gamepad button |
+
+| Return                        |
+| ----------------------------- |
+| `Boolean` : Button is pressed |
+
+| Buttons Alias |
+| ------------- |
+| a             |
+| b             |
+| x             |
+| y             |
+| dpleft        |
+| dpup          |
+| dpdown        |
+| dpright       |
+| leftshoulder  |
+| rightshoulder |
+
+**Example**
+
+```lua
+function _init()
+	sprite = {
+        x = 90,
+        y = 90,
+    }
+end
+
+function _render()
+	litiumapi.litgraphics.rect("fill", sprite.x, sprite.y, 32, 32)
+end
+
+function update(elapsed)
+    if litiumapi.litinput.gamepad.isButtonPressed("dpleft") then
+		sprite.x = sprite.x + 5
+    end
+    if litiumapi.litinput.gamepad.isButtonPressed("dpright") then
+		sprite.x = sprite.x - 5
+    end
+    if litiumapi.litinput.gamepad.isButtonPressed("dpup") then
+		sprite.y = sprite.y - 5
+    end
+    if litiumapi.litinput.gamepad.isButtonPressed("dpdown") then
+		sprite.y = sprite.y + 5
+    end
 end
 ```
