@@ -67,7 +67,7 @@ function _keydown(k, code)
 end
 ```
 
-##_gamepaddown()
+## _gamepaddown()
 
 
 
