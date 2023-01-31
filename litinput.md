@@ -23,7 +23,7 @@ end
 | ------------- | ------------------------------ |
 | `string`: key | The key you want check is down |
 
-[[Check here to see the key constants](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)
+[Check here to see the key constants](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)](https://github.com/Litium-org/SuperLitium/wiki/keyconstants)
 
 | Return                     |
 | -------------------------- |
