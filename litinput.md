@@ -125,7 +125,7 @@ end
 
 | Parameters | Usage              |
 | ---------- | ------------------ |
-| button     | The gamepad button |
+| `string` button     | The gamepad button |
 
 | Return                        |
 | ----------------------------- |
