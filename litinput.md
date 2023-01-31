@@ -173,3 +173,37 @@ function update(elapsed)
     end
 end
 ```
+
+### litinput.gamepad.vibrateGamepad()
+
+Usage :
+
+```lua
+litiumapi.litinput.gamepad.vibrateGamepad(side, strength, duration)
+```
+
+| Parameters | Usage              |
+| ---------- | ------------------ |
+| `string` side     | The gamepad button |
+| `number` strength     | The gamepad button |
+| `number` duration     | The gamepad button |
+
+| Return                        |
+| ----------------------------- |
+| `Boolean` : Vibration sucess |
+
+| Allowed sides |
+| ------------- |
+| left |
+| right |
+| both |
+
+**Example**
+
+```lua
+function _gamepaddown(jstk, button)
+    if litiumapi.litinput.gamepad.isButtonPressed("a") then
+        sucess = litinput.gamepad.vibrateGamepad("left", 0.4, 1)
+    end
+end
+```
